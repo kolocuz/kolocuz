@@ -5,8 +5,7 @@
 ## Проекты
 
 - [**kolocplayer**](https://github.com/kolocuz/kolocplayer) — музыкальный плеер на Python
-- [**FNF-PlusPlusEngine**](https://github.com/kolocuz/FNF-PlusPlusEngine) — форк Psych 1.0.4 с поддержкой мобильных
-- [**AI-Horde-Worker-Neko**](https://github.com/kolocuz/AI-Horde-Worker-Neko) — превращает ПК в ноду AI Horde
+- [**AI-Horde-Worker-Neko**](https://github.com/kolocuz/AI-Horde-Worker-Neko) — AI Horde
 - [**kolocuz.github.io**](https://kolocuz.github.io) — мой сайт
 
 ## Связаться
